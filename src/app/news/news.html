@@ -1,0 +1,29 @@
+<section class="news-section">
+
+  <h2>Останні новини</h2>
+
+  <app-news-card
+    [title]="'Angular отримав нову версію'"
+    [author]="'Басалик Ілля'"
+    (newsRead)="onNewsRead($event)">
+  </app-news-card>
+
+  <app-news-card
+    [title]="'Штучний інтелект змінює освіту'"
+    [author]="'Дмитро Горбач'"
+    (newsRead)="onNewsRead($event)">
+  </app-news-card>
+
+  <app-news-card
+    [title]="'Нові технології у веброзробці'"
+    [author]="'Масюк Ангеліна'"
+    (newsRead)="onNewsRead($event)">
+  </app-news-card>
+
+  @if (selectedNews) {
+    <div class="message">
+      Відкрито новину: {{ selectedNews }}
+    </div>
+  }
+
+</section>
