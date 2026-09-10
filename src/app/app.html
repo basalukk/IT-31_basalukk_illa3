@@ -1,9 +1,9 @@
-<app-header
-  [title]="siteName">
-</app-header>
+<nav>
+  <a routerLink="/">Головна</a>
+  <a routerLink="/about">Про сайт</a>
+  <a routerLink="/movies">Фільми</a>
+</nav>
 
-<main>
-  <app-news></app-news>
-</main>
+<hr>
 
-<app-footer></app-footer>
+<router-outlet></router-outlet>

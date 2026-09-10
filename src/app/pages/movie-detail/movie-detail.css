@@ -1,0 +1,31 @@
+:host {
+  display: block;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 70px 30px;
+}
+
+h1 {
+  font-size: 46px;
+  margin-bottom: 30px;
+}
+
+p {
+  font-size: 20px;
+  color: #d1d5db;
+  margin: 15px 0;
+}
+
+a {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 20px;
+  background: #3b82f6;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+a:hover {
+  background: #2563eb;
+}
