@@ -1,15 +1,23 @@
-<h1>Список фільмів</h1>
+<div class="movies-page">
+  <h1>Каталог фільмів</h1>
 
-<div *ngFor="let movie of movies">
-  <h2>{{ movie.title }}</h2>
+  <p class="subtitle">Список доступних фільмів</p>
 
-  <p>Рік: {{ movie.year }}</p>
+  <div class="movies-grid">
+    @for (movie of movies(); track movie.id) {
+      <div class="movie-card">
+        <h2>{{ movie.title }}</h2>
 
-  <p>Рейтинг: {{ movie.rating }}/10</p>
+        <p><strong>Жанр:</strong> {{ movie.genre }}</p>
+        <p><strong>Рік:</strong> {{ movie.year }}</p>
+        <p><strong>Рейтинг:</strong> {{ movie.rating }}</p>
 
-  <a [routerLink]="['/movie', movie.id]">
-    Переглянути деталі
-  </a>
+        <p>{{ movie.description }}</p>
 
-  <hr>
+        <a [routerLink]="['/item', movie.id]">
+          Переглянути деталі
+        </a>
+      </div>
+    }
+  </div>
 </div>
